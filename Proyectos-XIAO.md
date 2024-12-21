@@ -24,6 +24,8 @@ Blog: [Profe Tolocka](https://www.profetolocka.com.ar/)
 
 Redes: [linktr.ee](https://linktr.ee/profetolocka)
 
+## Proyectos organizados por placas
+
 [[ESP32-C3]]
 
 [[RP2040]]
